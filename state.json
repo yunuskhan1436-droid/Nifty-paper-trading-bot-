@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-03",
-  "trades": 1,
-  "daily_loss": 10.0,
+  "date": "2026-12-04",
+  "trades": 0,
+  "daily_loss": 0,
   "position": null,
-  "last_candle": "2026-12-03 13:50:00+05:30"
+  "last_candle": "2026-12-04 10:15:00+05:30"
 }
