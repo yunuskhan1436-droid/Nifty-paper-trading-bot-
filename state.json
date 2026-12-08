@@ -2,9 +2,6 @@
   "date": "2026-12-08",
   "trades": 1,
   "daily_loss": 0,
-  "position": {
-    "direction": "SELL",
-    "entry": 26033.30078125
-  },
-  "last_candle": "2026-12-08 12:10:00+05:30"
+  "position": null,
+  "last_candle": "2026-12-08 13:35:00+05:30"
 }
